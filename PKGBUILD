@@ -1,7 +1,7 @@
 # Maintainer: Koourl <469661756@qq.com>
 
 pkgname=meatshell-autopac
-pkgver=0.8.8
+pkgver=0.8.9
 pkgrel=1
 pkgdesc='Lightweight SSH/SFTP/terminal client (prebuilt binary)'
 arch=('x86_64')
@@ -16,7 +16,7 @@ optdepends=('freerdp: RDP remote desktop sessions')
 # The released binary is already stripped.
 options=('!strip' '!debug')
 source_x86_64=("meatshell-${pkgver}-x86_64.tar.gz::https://github.com/yituorou/meatshell/releases/download/v${pkgver}/meatshell-v${pkgver}-linux-x86_64.tar.gz")
-sha256sums_x86_64=('57b5cbee4805db5d067a424e4d5bb0606e5ab18e00c94737209a32d5cb8da4ba')
+sha256sums_x86_64=('d1fc082396356c6c34484bc098557a22e704cdb42f57546decb932a459a4844d')
 
 package() {
     local _dir="${srcdir}/meatshell-v${pkgver}-linux-x86_64"
