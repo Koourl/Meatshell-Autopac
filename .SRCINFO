@@ -1,0 +1,23 @@
+pkgbase = meatshell-autopac
+	pkgdesc = Lightweight SSH/SFTP/terminal client (prebuilt binary)
+	pkgver = 0.8.8
+	pkgrel = 1
+	url = https://github.com/yituorou/meatshell
+	arch = x86_64
+	license = MIT
+	license = Apache-2.0
+	depends = fontconfig
+	depends = freetype2
+	depends = libxkbcommon
+	depends = gtk3
+	depends = hicolor-icon-theme
+	optdepends = freerdp: RDP remote desktop sessions
+	provides = meatshell
+	conflicts = meatshell
+	conflicts = meatshell-bin
+	options = !strip
+	options = !debug
+	source_x86_64 = meatshell-0.8.8-x86_64.tar.gz::https://github.com/yituorou/meatshell/releases/download/v0.8.8/meatshell-v0.8.8-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 57b5cbee4805db5d067a424e4d5bb0606e5ab18e00c94737209a32d5cb8da4ba
+
+pkgname = meatshell-autopac
